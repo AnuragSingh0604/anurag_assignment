@@ -100,8 +100,8 @@ const UpdateProduct = () => {
       if (result && result.id) {
         navigate("/");
       }
-    } catch (error) {
-      console.error(error);
+    } catch (e) {
+      console.error(e);
     } finally {
       setIsSubmitting(false);
     }
